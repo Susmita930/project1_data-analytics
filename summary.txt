@@ -1,0 +1,24 @@
+DATA ANALYTICS PROJECT SUMMARY
+
+1. Dataset:
+The Train.csv file was taken from Kaggle and used for performing the analysis.
+
+2. Data Cleaning:
+- Checked the dataset for missing values.
+- Replaced missing values in the Age column with the mean value.
+- Dropped the Cabin column because it had too many missing entries.
+- Removed duplicate rows to improve data accuracy.
+
+3. Data Filtering:
+- Filtered female passengers for separate study.
+- Selected passengers with Age greater than 30.
+- Filtered the records of passengers who survived.
+
+4. Analysis:
+- Found that the survival rate of females was higher compared to males.
+- Used the describe() function to understand basic statistics.
+- Created graphs to visualize survival trends.
+
+5. Conclusion:
+After cleaning and filtering, the dataset became organized and suitable for analysis.
+A clear gender-based difference in survival rate was observed.
